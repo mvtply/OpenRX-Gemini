@@ -4925,7 +4925,7 @@
 				)
 			)
 		)
-		(property "Value" "47p"
+		(property "Value" "47pF"
 			(at 335.28 158.75 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5019,7 +5019,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC Part" "C85908"
+			(at 335.28 163.83 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 100.33 96.52 0)
@@ -7808,7 +7817,7 @@
 				)
 			)
 		)
-		(property "Value" "47p"
+		(property "Value" "47pF"
 			(at 274.32 180.34 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7902,7 +7911,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC Part" "C85908"
+			(at 274.32 185.42 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "OpenRX-Shared:SKY13373-460LF")
 		(at 307.34 163.83 180)
@@ -8380,7 +8398,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JOHANSON(约翰逊)"
+		(property "Manufacturer" "Johanson Dielectrics"
 			(at 168.91 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -8448,7 +8466,34 @@
 				)
 			)
 		)
-	)
+	
+		(property "Alt MPN" "2450FM07D0034001T (new Johanson GPN, LCSC C6054595)"
+			(at 168.91 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC Part" "C2651081"
+			(at 168.91 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sourcing" "0 at JLCPCB on 2026-12-30; pre-order LCSC C2651081 (9,965 in stock) into the JLCPCB parts library before assembly"
+			(at 168.91 144.78 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 214.63 148.59 0)
@@ -8763,7 +8808,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1n"
+		(property "Value" "1nF"
 			(at 292.1 173.9899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8858,7 +8903,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC Part" "C85934"
+			(at 288.29 172.72 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 190.5 166.37 90)
@@ -8881,7 +8935,7 @@
 				)
 			)
 		)
-		(property "Value" "47p"
+		(property "Value" "47pF"
 			(at 190.5 161.29 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8975,7 +9029,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "LCSC Part" "C85908"
+			(at 190.5 166.37 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "power:GND")
 		(at 200.66 118.11 270)
