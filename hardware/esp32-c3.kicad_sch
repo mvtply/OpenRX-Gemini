@@ -5460,7 +5460,16 @@
 				)
 			)
 		)
-	)
+	
+		(property "Alt MPN" "ESP32-C3FH4X (LCSC C39731285): drop-in here because pins 19-24 are unconnected; needs ExpressLRS built with ESP-IDF >= 4.4.7 / 5.1.3 for chip rev v1.1"
+			(at 133.35 101.6 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		))
 	(symbol
 		(lib_id "Device:C")
 		(at 175.26 90.17 0)
@@ -6096,7 +6105,7 @@
 				)
 			)
 		)
-		(property "Value" "2450AT18A100E"
+		(property "Value" "2450AT18A0100001E"
 			(at 246.38 86.614 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6117,7 +6126,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://lcsc.com/product-detail/RF-Antenna_JOHANSON_2450AT18A100E_2450AT18A100E_C89334.html"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/18559778-2450AT18A0100001E/C17430588"
 			(at 231.14 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6139,7 +6148,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C89334"
+		(property "LCSC Part" "C17430588"
 			(at 228.6 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6150,7 +6159,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C89334"
+		(property "LCSC" "C17430588"
 			(at 323.85 -11.43 0)
 			(hide yes)
 			(show_name no)
@@ -6172,7 +6181,7 @@
 				)
 			)
 		)
-		(property "MPN" "2450AT18A100E"
+		(property "MPN" "2450AT18A0100001E"
 			(at 231.14 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -8916,7 +8925,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2168164"
+		(property "LCSC" "C76941"
 			(at 241.3 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8927,7 +8936,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2168164"
+		(property "LCSC Part" "C76941"
 			(at 241.3 34.29 0)
 			(hide yes)
 			(show_name no)
@@ -8938,7 +8947,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 161.29 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -8949,7 +8958,7 @@
 				)
 			)
 		)
-		(property "MPN" "GRM033R61A103KA01J"
+		(property "MPN" "GRM033R71A103KA01D"
 			(at 161.29 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -11043,7 +11052,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C206435"
+		(property "LCSC" "C237441"
 			(at 220.98 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -11054,7 +11063,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "muRata"
+		(property "Manufacturer" "Murata Electronics"
 			(at 220.98 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -11065,7 +11074,7 @@
 				)
 			)
 		)
-		(property "MPN" "LQP03TN2N5C02D"
+		(property "MPN" "LQP03HQ2N5B02D"
 			(at 220.98 81.28 0)
 			(hide yes)
 			(show_name no)

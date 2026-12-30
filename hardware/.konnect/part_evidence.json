@@ -1,0 +1,258 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "pe_2042c583730e28e0",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "f9a91d14-41ba-484e-b665-ef4b5fb55cfa",
+        "reference": "L4",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "LQP03HQ2N5B02D",
+          "package": "0201",
+          "lcsc": "C237441"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 5,
+          "variant": "5x pilot batch"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": 199,
+              "min_quantity": 1,
+              "unit_price": 0.036
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": 199,
+                "min_quantity": 1,
+                "unit_price": 0.036
+              },
+              {
+                "max_quantity": 599,
+                "min_quantity": 200,
+                "unit_price": 0.029
+              },
+              {
+                "max_quantity": 1999,
+                "min_quantity": 600,
+                "unit_price": 0.025
+              },
+              {
+                "max_quantity": 14999,
+                "min_quantity": 2000,
+                "unit_price": 0.023
+              },
+              {
+                "max_quantity": 29999,
+                "min_quantity": 15000,
+                "unit_price": 0.018
+              },
+              {
+                "max_quantity": null,
+                "min_quantity": 30000,
+                "unit_price": 0.017
+              }
+            ],
+            "quantity": 5,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 18230
+          }
+        },
+        "qualification_reasons": [
+          "Same 2.5 nH value and 0201 size as LQP03TN2N5C02D, which has 13 left at JLCPCB and 0 at LCSC",
+          "HQ series: higher Q and ±0.1 nH tolerance (B) versus ±0.2 nH (C), better for the ESP32-C3 RF match",
+          "18,230 in JLCPCB catalog, 16,521 live on 2026-12-30"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C237441"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "L4",
+            "sha256": "7eeba22bab9e46541f81cbc06254df9e215cbd694e75f9cca63a643966098fd4"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "3cf3cd5b849945a394f8bfa5b598eba21e04f3fd4b8a0b25170c93a44e2c195f",
+            "files": {
+              "esp32-c3.kicad_sch": "3a32193a3d3f83e1941d2ee6658770c0d55e6ec0a53e66ff8f35481e2eaf692c"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pe_89be91a355375053",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "a2770cd5-d09f-40e0-b616-9cd0600cd4ec",
+        "reference": "C26",
+        "identity": {
+          "manufacturer": "Murata Electronics",
+          "mpn": "GRM033R71A103KA01D",
+          "package": "0201",
+          "lcsc": "C76941"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 5,
+          "variant": "5x pilot batch"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": null,
+              "min_quantity": 1,
+              "unit_price": 0.005
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": null,
+                "min_quantity": 1,
+                "unit_price": 0.005
+              }
+            ],
+            "quantity": 5,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 520730
+          }
+        },
+        "qualification_reasons": [
+          "Same 10 nF, 10 V, ±10 %, 0201 as GRM033R61A103KA01J, which has 37 at JLCPCB and 0 at LCSC",
+          "X7R dielectric instead of X5R: better over temperature",
+          "520,730 in JLCPCB catalog, 478,834 live on 2026-12-30"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C76941"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "C26",
+            "sha256": "0f4c6cbf10e2961bf3bce325e478ec7f6da99a3f3adf6638c816e49afb514f78"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "b7ee9a674dd95342c34543cd8ddfec6542c5163e0b0ac2e449e72090ac46981e",
+            "files": {
+              "esp32-c3.kicad_sch": "81b677beda5bf3cad3dcb1e4e8de5f11745a69d4d0c735eb598e225d4e5c0244"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "pe_0cf0553b73a6a431",
+      "supersedes": null,
+      "decision": {
+        "symbol_uuid": "2e3a8336-09e3-4ce7-a64d-64e1765bf931",
+        "reference": "AE1",
+        "identity": {
+          "manufacturer": "Johanson Dielectrics",
+          "mpn": "2450AT18A0100001E",
+          "package": "1206",
+          "lcsc": "C17430588"
+        },
+        "supply_route": {
+          "route": "jlcpcb_assembly"
+        },
+        "build_context": {
+          "quantity": 5,
+          "variant": "5x pilot batch"
+        },
+        "catalog": {
+          "observed": {
+            "applicable_break": {
+              "max_quantity": 9,
+              "min_quantity": 1,
+              "unit_price": 0.8
+            },
+            "currency": "USD",
+            "downloaded_at": "2026-12-30T11:40:19Z",
+            "observed_at": "2026-12-21T15:31:06Z",
+            "observed_at_basis": "feed_last_modified",
+            "price_breaks": [
+              {
+                "max_quantity": 9,
+                "min_quantity": 1,
+                "unit_price": 0.8
+              },
+              {
+                "max_quantity": 29,
+                "min_quantity": 10,
+                "unit_price": 0.783
+              },
+              {
+                "max_quantity": 99,
+                "min_quantity": 30,
+                "unit_price": 0.772
+              },
+              {
+                "max_quantity": null,
+                "min_quantity": 100,
+                "unit_price": 0.759
+              }
+            ],
+            "quantity": 5,
+            "source": "https://bouni.github.io/kicad-jlcpcb-tools",
+            "stock": 2389
+          }
+        },
+        "qualification_reasons": [
+          "Same Johanson 2.4 GHz chip antenna under its new global part number; legacy 2450AT18A100E (C89334) has 0 at JLCPCB",
+          "Same 3.2x1.6 mm (1206) body and pads, so the ANT-SMD_L3.2-W1.6 footprint and keep-out are unchanged",
+          "2,389 in JLCPCB catalog, 2,040 live on 2026-12-30"
+        ],
+        "record": {
+          "source": {
+            "kind": "catalog",
+            "ref": "LCSC C17430588"
+          },
+          "observed_at": "2026-12-21T15:31:06Z",
+          "content_sha256": null,
+          "subject": {
+            "id": "AE1",
+            "sha256": "f94e80638368131e9981d4c2b6902f91c41f8b03011c0284f2b06b79037a6c2b"
+          },
+          "tools": {
+            "konnect": "0.25.0",
+            "kicad": null
+          },
+          "reviewed_revision": {
+            "sha256": "778d493be5e0c822e4aafb33cb9b6d0ed322b16cbeb50458c2dbdb19335361f2",
+            "files": {
+              "esp32-c3.kicad_sch": "526f5ab713795764f6b5338b0af8eee41b0af030d2005667cf4c2ac1e773c215"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
